@@ -1,0 +1,19 @@
+Of course the most useful resource to learn Angular is from the official site [angular.io](https://angular.io/), but here are some other resources that I have read to follow along for the project.
+
+**!!** **[Official style guide](https://angular.io/guide/styleguide)**
+
+**!!** **[Official routing guide](https://angular.io/guide/router)**
+
+### Blogs:
+
+[Angular CLI tutorial](https://levelup.gitconnected.com/angular-cli-tutorial-3bc7ed11fc55)
+
+[Angular CLI useful commands](https://levelup.gitconnected.com/angular-cli-useful-commands-1023e93b843b)
+
+[Best practices in Angular](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
+
+[Angular folder structure](https://medium.com/@motcowley/angular-folder-structure-d1809be95542)
+
+[Planning the architecture of Angular app](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
+
+[Dependencies vs. Dev Dependencies](https://medium.com/@stalonadsl948/dependencies-vs-devdependencies-926e096a3dee)
