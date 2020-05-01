@@ -19,3 +19,5 @@ Of course the most useful resource to learn Angular is from the official site [a
 [Dependencies vs. Dev Dependencies](https://medium.com/@stalonadsl948/dependencies-vs-devdependencies-926e096a3dee)
 
 [Adding CSS and JavaScript to Angular](https://medium.com/@davembush/adding-css-and-javascript-to-an-angular-cli-project-2b843a8283f3)
+
+[Styling Angular wish Bootstrap](https://www.smashingmagazine.com/2019/02/angular-application-bootstrap/)
