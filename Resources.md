@@ -23,3 +23,5 @@ Of course the most useful resource to learn Angular is from the official site [a
 [Styling Angular wish Bootstrap](https://www.smashingmagazine.com/2019/02/angular-application-bootstrap/)
 
 [Pass data from ng-bootstrap modal](https://medium.com/@izzatnadiri/how-to-pass-data-to-and-receive-from-ng-bootstrap-modals-916f2ad5d66e)
+
+[Dockerizing an Angular app](https://mherman.org/blog/dockerizing-an-angular-app/)
