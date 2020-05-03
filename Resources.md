@@ -4,7 +4,7 @@ Of course the most useful resource to learn Angular is from the official site [a
 
 **!!** **[Official routing guide](https://angular.io/guide/router)**
 
-### Blogs:
+## Blogs:
 
 [Angular CLI tutorial](https://levelup.gitconnected.com/angular-cli-tutorial-3bc7ed11fc55)
 
@@ -24,4 +24,7 @@ Of course the most useful resource to learn Angular is from the official site [a
 
 [Pass data from ng-bootstrap modal](https://medium.com/@izzatnadiri/how-to-pass-data-to-and-receive-from-ng-bootstrap-modals-916f2ad5d66e)
 
+### Tooling
+
 [Dockerizing an Angular app](https://mherman.org/blog/dockerizing-an-angular-app/)
+[Dockerizing an Angular app with Karma and Protrator](https://itnext.io/dockerizing-an-angular-app-with-karma-and-protractor-containers-3b4c53ea807f)
