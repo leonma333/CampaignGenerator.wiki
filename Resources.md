@@ -27,4 +27,5 @@ Of course the most useful resource to learn Angular is from the official site [a
 ### Tooling
 
 [Dockerizing an Angular app](https://mherman.org/blog/dockerizing-an-angular-app/)
+
 [Dockerizing an Angular app with Karma and Protrator](https://itnext.io/dockerizing-an-angular-app-with-karma-and-protractor-containers-3b4c53ea807f)
