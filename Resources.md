@@ -21,3 +21,5 @@ Of course the most useful resource to learn Angular is from the official site [a
 [Adding CSS and JavaScript to Angular](https://medium.com/@davembush/adding-css-and-javascript-to-an-angular-cli-project-2b843a8283f3)
 
 [Styling Angular wish Bootstrap](https://www.smashingmagazine.com/2019/02/angular-application-bootstrap/)
+
+[Pass data from ng-bootstrap modal](https://medium.com/@izzatnadiri/how-to-pass-data-to-and-receive-from-ng-bootstrap-modals-916f2ad5d66e)
