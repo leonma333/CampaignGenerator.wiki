@@ -24,6 +24,8 @@ Of course the most useful resource to learn Angular is from the official site [a
 
 [Pass data from ng-bootstrap modal](https://medium.com/@izzatnadiri/how-to-pass-data-to-and-receive-from-ng-bootstrap-modals-916f2ad5d66e)
 
+[Font Awesome in Angular](https://www.angularjswiki.com/angular/how-to-use-font-awesome-icons-in-angular-applications/)
+
 ### Tooling
 
 [Dockerizing an Angular app](https://mherman.org/blog/dockerizing-an-angular-app/)
