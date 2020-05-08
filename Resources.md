@@ -39,3 +39,6 @@ Of course the most useful resource to learn Angular is from the official site [a
 ### Testing
 
 [Unit testing Angular tutorial](https://codecraft.tv/courses/angular/unit-testing/overview/)
+
+# Continuous integration
+[Angular + Travis + Firebase](https://alligator.io/angular/angular-travis-ci-firebase-hosting/)
