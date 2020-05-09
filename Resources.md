@@ -42,4 +42,5 @@ Of course the most useful resource to learn Angular is from the official site [a
 
 # DevOps
 [Angular + Travis + Firebase](https://alligator.io/angular/angular-travis-ci-firebase-hosting/)
+
 [Angular + Nginx](https://medium.com/@tiangolo/angular-in-docker-with-nginx-supporting-environments-built-with-multi-stage-docker-builds-bb9f1724e984)
