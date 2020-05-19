@@ -1,12 +1,12 @@
 # Overview
-### [Quick start](Quick-start)	 
- [Proposal](Proposal)	
+### [Quick start](Quick-start)
+[Proposal](Proposal)	
 
 # Test Design		
-
-[Architecture](Architecture]
+[Architecture](Architecture)
 
 [Testing](Testing)
 
 # Other	
- [Resources](Resources)
+[Resources](Resources)
+[To Do](To-Do)
