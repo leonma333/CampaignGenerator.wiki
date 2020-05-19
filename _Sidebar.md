@@ -4,5 +4,9 @@
 
 # Test Design		
 
+[Architecture](Architecture]
+
+[Testing](Testing)
+
 # Other	
  [Resources](Resources)
