@@ -6,7 +6,7 @@ CampaignGenerator does not send campaigns to users since its purpose is to gener
 
 <sup>Figure 1: Simplified view of CampaignGenerator workflow</sup>
 
-Quill already provides abundant tools for typical WYSIWYG editor, but admins can adding new functionalities themselves for their specific needs following the [guide](https://quilljs.com/guides/cloning-medium-with-parchment/) <sup>1</sup>. Again, all CampaignGenerator does is to set up all the necessary data, especially the content, for the backend workers to actually send the campaigns. The goal is to minimize the backend workers' workload, so ideally, the only work is to grab the template and send campaigns to email provider and/or notification service. Some times the campaign has a placeholder for dynamic content, then there involves some works before sending it to users. Figure 2 shows a typical worker's workflow.
+Quill already provides abundant tools for typical WYSIWYG editor, but admins can adding new functionalities themselves for their specific needs following the [guide](https://quilljs.com/guides/building-a-custom-module/) <sup>1</sup>. Again, all CampaignGenerator does is to set up all the necessary data, especially the content, for the backend workers to actually send the campaigns. The goal is to minimize the backend workers' workload, so ideally, the only work is to grab the template and send campaigns to email provider and/or notification service. Some times the campaign has a placeholder for dynamic content, then there involves some works before sending it to users. Figure 2 shows a typical worker's workflow.
 
 ![CampaignGenerator Worker](https://i.imgur.com/U1fOHeO.jpg)
 
@@ -14,4 +14,4 @@ Quill already provides abundant tools for typical WYSIWYG editor, but admins can
 
 ---
 
-<sup>1</sup> Now directing to Quill "adding new embed" guide, will change to CampaignGenerator-specific guide
+<sup>1</sup> Now directing to Quill "adding new embed" guide, will change to CampaignGenerator-specific guide.
