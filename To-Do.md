@@ -1,7 +1,7 @@
 - [x] Add demographics option to campaign.
 - [ ] Add translation option to campaign.
 - [x] Add sort by functionality on home page.
-- [x] Add search bar on home page for fast fuzzy search. (not fuzzy tho, can't really implement with Firebase)
+- [x] Add search bar on home page for fast fuzzy search. _(not fuzzy tho, can't really implement with Firebase)_
 - [x] Add pagination on home page.
 - [ ] Add like button to campaign.
 
