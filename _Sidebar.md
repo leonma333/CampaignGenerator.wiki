@@ -1,6 +1,6 @@
 # Overview
 ### [Quick start](Quick-start)
-**[Examples](Example)**
+**[Examples](Examples)**
 
 [Proposal](Proposal)
 
