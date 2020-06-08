@@ -1,15 +1,17 @@
 # Overview
 ### [Quick start](Quick-start)
-[Proposal](Proposal)	
+**[Example](Example)**
 
-# Test Design		
+[Proposal](Proposal)
+
+# Design/Dev
 [Architecture](Architecture)
 
 [Data schema](Data-schema)
 
 [Testing](Testing)
 
-# Other	
+# Other
 [Resources](Resources)
 
 [To Do](To-Do)
