@@ -1,1 +1,89 @@
-WIP
+The end goal of CampaignGenerator is to generate campaign data to allow downstream to process. Currently there are six fields in each campaign data:
+
+``` TypeScript
+{
+    name: string,
+    content: map,
+    schedule: map,
+    demographic: map,
+    start: time,
+    timestamp: time,
+    // TODO: translations
+}
+```
+
+### name
+`string` type contains the name of the campaign. For example, "Get 50% discounts on these products".
+
+### content
+`map`/`object` type contains the content of the campaign. It is in [Delta](https://quilljs.com/docs/delta/) format. For example:
+
+``` TypeScript
+{
+  ops: [
+    { insert: 'Gandalf', attributes: { bold: true } },
+    { insert: ' the ' },
+    { insert: 'Grey', attributes: { color: '#cccccc' } }
+  ]
+}
+```
+
+### schedule
+`map`/`object` type contains the schedule for the campaign to be sent. The schema for the type is follow:
+
+``` TypeScript
+{
+    type: string, // 'onetime' or 'recurring'
+    dateStart: map = {
+        year: number,
+        month: number,
+        day: number
+    },
+    dateEnd: map = {
+        year: number,
+        month: number,
+        day: number
+    },
+    time: map = {
+        hour: number,
+        minute: number,
+        second: number
+    },
+    repeat: string, // 'day', 'week', 'month', or 'year',
+    weekDays: Array, // [1~7] (i.e. monday~sunday)
+    monthDay: map = {
+        day: number,
+        number: number
+    },
+    yearDay: map = {
+        month: number,
+        day: number,
+        number: number
+    }
+```
+
+**type**: indicates the campaign is onetime.
+
+**dateStart**: indicates the start date of the campaign.
+
+**dateEnd**: indicates the end date of the campaign.
+
+**time**: indicates when to send the campaign on a day.
+
+**repeat**: indicates how frequent to send the campaign. Daily, weekly, monthly, or yearly.
+
+**weekDays**: if the `repeat` is `week` then this indicates a list of days in a week to send the campaign.
+
+**monthDay**: if the `repeat` is `month` and `number` and `day` fields are not `null` then this indicates the campaign repeats every month on the `number` (e.g. 1 = first, 2 = second) of `day` (e.g. 1 = Monday, 2 = Tuesday), otherwise the campaign repeats monthly on each month day from the `dateStart` field.
+
+**yearDay**: if the `repeat` is `year` and `number` and `day` and `month` fields are not `null` then this indicates the campaign repeats every year on the `number` (e.g. 1 = first, 2 = second) of `day` (e.g. 1 = Monday, 2 = Tuesday) in `month` (e.g. 1 = January, 2 = February`, otherwise the campaign repeats yearly on each date from the `dateStart` field.
+
+**Note**: the `monthDay` and `yearDay` fields might be redundant as it can simply be a `boolean` field to indicates it is an exact date or the number of week then infer the date from `dateStart` field. But it works is all it matters, plus redundancy make sure correctness.
+
+## Check whether a campaign has been sent
+
+To check whether a campaign has been sent or not given the `schedule` metadata, it is up to the users to implement their heuristics. But a general guideline is to update a `lastSent` timestamp field when a campaign has been processed by a worker. And the worker need to check the `lastSent` before start processing it to avoid duplicates.
+
+A one-time campaign example is easy, if the schedule is `2020-06-30 12:00:00`, and a worker processes it and mark a `lastSent` timestamp equivalent to `2020-06-30 12:30:15`. Then when other worker see the campaign will skip it because the `lastSent` is greater than the schedule sent.
+
+A recurring campaign example is a bit more tricky, if the schedule is repeating every month of 15th at 15:00:00, and a worker processes it and mark a `lastSent` of `2020-06-15 15:20:40`. Then when other worker see the campaign will skip it because `lastSent` is greater than current month 15th at 15:00:00. Same thing applied to other recurring types.
