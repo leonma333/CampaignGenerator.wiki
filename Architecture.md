@@ -1,1 +1,1 @@
-WIP
+CampaignGenerator is an Angular project, so it follows the convention of the Angular community (see [Resources](Resources) page for more details).
