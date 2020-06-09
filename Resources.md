@@ -1,4 +1,4 @@
-Of course the most useful resource to learn Angular is from the official site [angular.io](https://angular.io/), but here are some other resources that I have read to follow along for the project.
+CampaignGenerator is my first Angular project, so I have dig into many resources to learn to set up, code, and publish it. Of course the most useful resource to learn Angular is from the official site [angular.io](https://angular.io/), but here are some other resources that I have read to follow along for the project.
 
 **!!** **[Official style guide](https://angular.io/guide/styleguide)**
 
