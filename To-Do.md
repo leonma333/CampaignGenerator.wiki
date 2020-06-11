@@ -5,6 +5,6 @@
 - [x] Add pagination on home page.
 - [x] Add dynamic content field on editor.
 - [ ] Add like button to campaign.
-- [ ] Add Google log in to prevent DDoS.
+- [x] Add Google log in to prevent DDoS.
 
 Create a new issue if there is anything you want to request.
