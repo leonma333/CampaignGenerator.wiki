@@ -110,6 +110,10 @@ The end goal of CampaignGenerator is to generate campaign data to allow downstre
 
 `time` type indicates the time when the campaign is generated. Convenience metadata for sorting purpose.
 
+## Complete examples
+
+Now we can look at the actual data from the [examples](Examples) page.
+
 ## Check whether a campaign has been sent
 
 To check whether a campaign has been sent or not given the `schedule` metadata, it is up to the users to implement their heuristics. But a general guideline is to update a `lastSent` timestamp field when a campaign has been processed by a worker. And the worker need to check the `lastSent` before start processing it to avoid duplicates.
