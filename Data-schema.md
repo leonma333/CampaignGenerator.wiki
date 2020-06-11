@@ -60,9 +60,10 @@ The end goal of CampaignGenerator is to generate campaign data to allow downstre
         day: number,
         number: number
     }
+}
 ```
 
-**type**: indicates the campaign is onetime.
+**type**: indicates the campaign is onetime or recurring.
 
 **dateStart**: indicates the start date of the campaign.
 
@@ -76,9 +77,38 @@ The end goal of CampaignGenerator is to generate campaign data to allow downstre
 
 **monthDay**: if the `repeat` is `month` and `number` and `day` fields are not `null` then this indicates the campaign repeats every month on the `number` (e.g. 1 = first, 2 = second) of `day` (e.g. 1 = Monday, 2 = Tuesday), otherwise the campaign repeats monthly on each month day from the `dateStart` field.
 
-**yearDay**: if the `repeat` is `year` and `number` and `day` and `month` fields are not `null` then this indicates the campaign repeats every year on the `number` (e.g. 1 = first, 2 = second) of `day` (e.g. 1 = Monday, 2 = Tuesday) in `month` (e.g. 1 = January, 2 = February`, otherwise the campaign repeats yearly on each date from the `dateStart` field.
+**yearDay**: if the `repeat` is `year` and `number` and `day` and `month` fields are not `null` then this indicates the campaign repeats every year on the `number` (e.g. 1 = first, 2 = second) of `day` (e.g. 1 = Monday, 2 = Tuesday) in `month` (e.g. 1 = January, 2 = February), otherwise the campaign repeats yearly on each date from the `dateStart` field.
 
 **Note**: the `monthDay` and `yearDay` fields might be redundant as it can simply be a `boolean` field to indicates it is an exact date or the number of week then infer the date from `dateStart` field. But it works is all it matters, plus redundancy make sure correctness.
+
+### demographic
+
+`map`/`object` type contains the demographic for the campaign to be sent. The schema for the type is follow:
+
+``` TypeScript
+{
+    gender: string, // 'male', 'female', or 'neutral'
+    minAge: number,
+    maxAge: number,
+    countries: Array
+}
+```
+
+**gender**: indicates the gender the campaign is targeting. One of `male`, 'female`, or `neutral`.
+
+**minAge**: indicates the target users' minimal age.
+
+**maxAge**: indicates the target users' maximal age. If can be same as `minAge`, but cannot be smaller than `minAge`.
+
+**countries**: indicates list of countries the campaign is going to send. The complete list is in [constant.ts](https://github.com/Liang-Hsuan/CampaignGenerator/blob/master/src/app/constants.ts).
+
+### start
+
+`time` type, alias to `schedule.dateStart` + `schedule.time`. Convenience metadata for sorting purpose.
+
+### timestamp
+
+`time` type indicates the time when the campaign is generated. Convenience metadata for sorting purpose.
 
 ## Check whether a campaign has been sent
 
