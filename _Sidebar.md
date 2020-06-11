@@ -7,6 +7,8 @@
 # Design/Dev
 [Architecture](Architecture)
 
+**[Deploymnet](Deployment)**
+
 [Data schema](Data-schema)
 
 [Testing](Testing)
