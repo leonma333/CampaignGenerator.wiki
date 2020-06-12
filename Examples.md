@@ -11,3 +11,8 @@ Example 2: Recreating Wish campaign
 <img src="https://i.imgur.com/CABehtu.png" width=750 />
 
 Example 3: Recreating Quora feed
+
+### Schedule
+
+### Demographic
+
