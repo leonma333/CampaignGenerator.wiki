@@ -12,6 +12,8 @@ Example 2: Recreating Wish campaign
 
 Example 3: Recreating Quora feed
 
+The above examples data can be seen in [data schema section complete examples](https://github.com/Liang-Hsuan/CampaignGenerator/wiki/Data-schema#complete-examples).
+
 ### Schedule
 
 ### Demographic
