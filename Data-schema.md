@@ -114,6 +114,39 @@ The end goal of CampaignGenerator is to generate campaign data to allow downstre
 
 Now we can look at the actual data from the [examples](Examples) page.
 
+<details>
+    <summary>Click to see example 1 data</summary>
+
+    ``` TypeScript
+    {
+        ops: [
+            {
+            
+    ```
+</details>
+
+<details>
+    <summary>Click to see example 2 data</summary>
+
+    ``` TypeScript
+    {
+        ops: [
+            {
+            
+    ```
+</details>
+
+<details>
+    <summary>Click to see example 3 data</summary>
+
+    ``` TypeScript
+    {
+        ops: [
+            {
+            
+    ```
+</details>
+
 ## Check whether a campaign has been sent
 
 To check whether a campaign has been sent or not given the `schedule` metadata, it is up to the users to implement their heuristics. But a general guideline is to update a `lastSent` timestamp field when a campaign has been processed by a worker. And the worker need to check the `lastSent` before start processing it to avoid duplicates.
