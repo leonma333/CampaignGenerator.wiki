@@ -1,1 +1,3 @@
-WIP
+As a fully-working boilerplate. You can simply deployed the [docker](https://hub.docker.com/r/leonma333/campaign-generator) image. Just need to note that the image is using Firebase as data store, so you need to follow the guide in [quick start](https://github.com/Liang-Hsuan/CampaignGenerator/wiki/Quick-start#docker) section to connect to your own Firebase account.
+
+If you want to request more features or bug fixes feel free to create an issue. Otherwise, if you want to fork the project and add/modify for your own use cases, go ahead. No matter it is modify the [services](https://github.com/Liang-Hsuan/CampaignGenerator/tree/master/src/app/services) to connect to your own backend infrastructure, add more editor handlers, push more campaign metadata, create more components so on and so forth, the project makes it modularized to allow customizable changes.
