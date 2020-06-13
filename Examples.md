@@ -18,7 +18,7 @@ The above examples data can be seen in [data schema section complete examples](h
 
 <img src="https://i.imgur.com/vM4SAZ3.png" width=750 />
 
-Example 4: one time schedule
+Example 4: One time schedule
 
 <img src="https://i.imgur.com/MFOtrQR.png" width=750 />
 
@@ -30,3 +30,10 @@ Example 6: Recurring weekly schedule
 
 ### Demographic
 
+<img src="https://i.imgur.com/gzZgZPS.png" width=750 />
+
+Example 7: Targeting all genders from age 0 to 100 in Canada
+
+<img src="https://i.imgur.com/suPFg2c.png" width=750 />
+
+Example 8: Targeting male from age 15 to 80 in countries: Canada, United States, Japan, United Kingdom, Germany, France, Spain, South Korea
