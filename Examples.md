@@ -16,5 +16,17 @@ The above examples data can be seen in [data schema section complete examples](h
 
 ### Schedule
 
+<img src="https://i.imgur.com/vM4SAZ3.png" width=750 />
+
+Example 4: one time schedule
+
+<img src="https://i.imgur.com/MFOtrQR.png" width=750 />
+
+Example 5: Recurring yearly schedule
+
+<img src="https://i.imgur.com/6vKQcx1.png" width=750 />
+
+Example 6: Recurring weekly schedule
+
 ### Demographic
 
