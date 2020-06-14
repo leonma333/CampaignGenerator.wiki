@@ -24,4 +24,6 @@ All the mock files for data or classes are in the [`src/app/mocks`](https://gith
 
 ## Note on Adaptability
 
+All the environment dependent configurations are stored in [`src/environments`](https://github.com/Liang-Hsuan/CampaignGenerator/tree/master/src/environments) directory. These are static files, so once the Angular application has load the environment file during initialization it will use whatever the value in the file configuration. This is JavaScript application at the end, so how can we set the environment configurations using the system environment variables instead of hardcoded?
 
+Thanks to [this blog](https://www.jvandemo.com/how-to-use-environment-variables-to-configure-your-angular-application-without-a-rebuild/), now we can set the environment variables and [src/assets/env.template.js](https://github.com/Liang-Hsuan/CampaignGenerator/blob/master/src/assets/env.template.js) will grab the environment variables by running the command `envsubst < /app/src/assets/env.template.js > /app/src/assets/env.js`, and set the corresponding key value pair to `window['env']['xxx']`. We load `env.js` in the head of `index.html` which takes place before the Angular application is loaded that includes the environment config import. And 
