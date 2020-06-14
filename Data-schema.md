@@ -115,14 +115,130 @@ The end goal of CampaignGenerator is to generate campaign data to allow downstre
 Now we can look at the actual data from the [examples](Examples) page.
 
 <details>
-    <summary>Click to see example 1 data</summary>
+<summary>Click to see example 1 data</summary>
 
-    ``` TypeScript
-    {
-        ops: [
+``` TypeScript
+{
+    "name":"Fido Newsletter",
+    "content":{
+        "ops":[
             {
-            
-    ```
+                "insert":{
+                    "image":"https://blog.paytm.ca/wp-content/uploads/2016/03/Fido-logo-4-1-1-1.png"},
+                    "attributes":{
+                        "style":"display: block; margin: auto;",
+                        "width":"209"
+                    }
+            },{
+                "attributes":{
+                    "spacing":"1.5"
+                },
+                "insert":"\\n\\n"
+            },{
+                "attributes":{
+                    "bold":true,
+                    "size":"22px"
+                },
+                "insert":"FRIENDS AND FAMILY FIRST"
+            },{
+                "insert":"\\n",
+                "attributes":{
+                    "align":"center",
+                    "spacing":"36px"
+                }
+            },{
+                "attributes":{
+                    "bold":true
+                },
+                "insert":"SAVE UP TO $160 ON A NEW LINE AND GET THE SLEEK IPHONE XR"
+            },{
+                "attributes":{
+                    "align":"center",
+                    "spacing":"18px"
+                },
+                "insert":"\\n\\n"
+            },{
+                "attributes":{
+                    "bold":true,
+                    "size":"22px",
+                    "color":"#000000",
+                    "style":"border-width: initial; border-color: initial; border-image: initial; max-width: 100%; display: block; margin: auto;",
+                    "link":"http://mobile.fido.ca/a/hBe4ngrB74XVuB92DSwNs0inOUO/hero"
+                },
+                "insert":{
+                    "image":"http://f.mobile.fido.ca/i/13/2078373230/F202048_061020_Image_CBM_AAL_June_iPhoneXr_640x640_E.jpg"
+                }
+            },{
+                "insert":"\\n"
+            },{
+                "attributes":{
+                    "spacing":"18px"
+                },
+                "insert":"\\n"
+            },{
+                "insert":" SAVE UP TO $160 ",
+                "attributes":{
+                    "padding":"0.75em 0px",
+                    "color":"#000000",
+                    "size":"22px",
+                    "bold":true,
+                    "background":"#ffe600"
+                }
+            },{
+                "insert":"\\n",
+                "attributes":{
+                    "align":"center",
+                    "spacing":"1.5",
+                    "header":2
+                }
+            },{
+                "insert":"    on a new line   ",
+                "attributes":{
+                    "color":"#000000",
+                    "background":"#ffe600",
+                    "padding":"0.75em 0px"
+                }
+            },{
+                "attributes":{
+                    "spacing":"1.5",
+                    "align":"center"
+                },
+                "insert":"\\n"
+            },{
+                "insert":"\\n",
+                "attributes":{
+                    "header":1,
+                    "align":"center"
+                }
+            }
+        ]
+    },
+    "demographic": {
+        "maxAge":100,
+        "minAge":0,
+        "gender":"neutral",
+        "countries":["CA"]
+    },
+    "schedule":{
+        "type":"onetime",
+        "time":{
+            "minute":0,
+            "hour":15,
+            "second":0
+        },
+        "repeat":null,
+        "dateStart":{
+            "day":30,
+            "month":6,
+            "year":2020
+        },
+        "monthDay":null,
+        "weekDays":null,
+        "dateEnd":null,
+        "yearDay":null
+    }
+}
+```
 </details>
 
 <details>
